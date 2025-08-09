@@ -1,0 +1,2 @@
+[1754716662] Performed backup: \\?\C:\Users\namra\OneDrive\Desktop\sec part b\safebackup\example.txt -> \\?\C:\Users\namra\OneDrive\Desktop\sec part b\safebackup\example.bak
+[1754716679] Deleted file: \\?\C:\Users\namra\OneDrive\Desktop\sec part b\safebackup\example.txt
